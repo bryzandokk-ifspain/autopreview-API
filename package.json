@@ -1,0 +1,17 @@
+{
+  "name": "kodamesh-zstd-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone Zstandard decoder API for KodaMesh Roblox previews",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@mongodb-js/zstd": "^2.0.1",
+    "dotenv": "^16.4.7"
+  }
+}
