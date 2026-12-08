@@ -87,4 +87,4 @@ Never put the API key in a LocalScript, ReplicatedStorage, or any object replica
 
 ## Notes
 
-This API only decompresses and parses the JSON. It does not load Roblox assets or modify MeshParts. Those operations belong to the Roblox game scripts.
+This API only decompresses and parses the JSON. It does not load Roblox assets or modify MeshParts. Those operations belong to the Roblox game scripts. THIS API IS FOR THE AUTOPREVIEW ROBLOX GAME.
