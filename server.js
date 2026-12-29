@@ -12,7 +12,7 @@ const MAX_REQUEST_BYTES = 2 * 1024 * 1024;
 const MAX_DECOMPRESSED_BYTES = 8 * 1024 * 1024;
 
 if (API_KEY.length < 32) {
-    console.error('[FATAL] Set API_KEY in your environment. Use a random key of at least 32 characters.');
+    console.error('[FATAL] Set API_KEY in the env. A random key of at least 32 characters');
     process.exit(1);
 }
 
